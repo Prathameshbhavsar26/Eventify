@@ -1,0 +1,6 @@
+{
+  "name": "Eventify",
+  "description": "Discover live experiences, tech summits, electrifying festivals, and intimate workshops near you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
